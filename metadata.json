@@ -1,0 +1,6 @@
+{
+  "name": "블록 1989 — 레트로 테트리스",
+  "description": "8비트 아케이드와 포켓 콘솔 감성을 담은 클래식 레트로 테트리스 웹 게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Noto Sans KR', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    overscroll-behavior: none;
+    user-select: none;
+  }
+}
+
+.font-pixel {
+  font-family: 'Silkscreen', 'IBM Plex Mono', monospace;
+}
+
+.font-mono-num {
+  font-family: 'IBM Plex Mono', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+[data-theme='arcade'] {
+  --bg-outer: #0E1014;
+  --bg-cabinet: #171A21;
+  --bg-panel: #1E222B;
+  --bg-well: #0B0D11;
+  --border-outer: #343A46;
+  --border-inner: #282D38;
+  --text-primary: #F3EFE6;
+  --text-muted: #98A0B0;
+  --accent-bg: #E69F24;
+  --accent-hover: #F2B13D;
+  --accent-text: #111317;
+}
+
+[data-theme='pocket'] {
+  --bg-outer: #C6C2B6;
+  --bg-cabinet: #D8D4C8;
+  --bg-panel: #9BBC0F;
+  --bg-well: #8BAC0F;
+  --border-outer: #57584E;
+  --border-inner: #306230;
+  --text-primary: #0F380F;
+  --text-muted: #306230;
+  --accent-bg: #0F380F;
+  --accent-hover: #1D4D1D;
+  --accent-text: #9BBC0F;
+}
+
+[data-theme='amber'] {
+  --bg-outer: #100C05;
+  --bg-cabinet: #191308;
+  --bg-panel: #221A0B;
+  --bg-well: #0B0803;
+  --border-outer: #5C4314;
+  --border-inner: #3D2C0D;
+  --text-primary: #FFB627;
+  --text-muted: #B88220;
+  --accent-bg: #FFB627;
+  --accent-hover: #FFC857;
+  --accent-text: #140E04;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
